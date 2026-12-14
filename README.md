@@ -1,7 +1,5 @@
 # MESA colorectal cancer classification — v0.1.1
 
-基于公开血液cfDNA甲基化数据的结直肠癌分类与泛化评估。
-
 This project reproduces a fixed baseline and examines its performance across sampling
 sources and sample groups. The model, data split and recorded results are unchanged
 in v0.1.1; this revision edits documentation and comments.
