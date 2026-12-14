@@ -1,0 +1,12 @@
+{
+  "archive": {
+    "filename": "processed_data_202312.zip",
+    "size_bytes": 193646966,
+    "sha256": "339e5dd08e1e3e3ce5f22124423a75e0c9e9742edf88f2205b709dd5bfe52a83"
+  },
+  "clinical": {
+    "filename": "13073_2023_1280_MOESM1_ESM.xlsx",
+    "size_bytes": 378140,
+    "sha256": "9bc540aacfbb3ffe53743369d187f91166e34cc9cf36c7a95722c374acaa83a9"
+  }
+}

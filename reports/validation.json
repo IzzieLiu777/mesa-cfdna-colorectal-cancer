@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "python": "3.15.3 (v3.15.3:3c3c05ec04b, Dec  8 2026, 09:25:35) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "notebooks": [
+    {
+      "name": "01_data_audit.ipynb",
+      "fresh_kernel_execution": "passed"
+    },
+    {
+      "name": "02_baseline_models.ipynb",
+      "fresh_kernel_execution": "passed"
+    },
+    {
+      "name": "03_fixed_evaluation.ipynb",
+      "fresh_kernel_execution": "passed"
+    }
+  ],
+  "validation_type": "fresh-kernel execution plus comparison with source-computer CSVs",
+  "source_notebook_outputs_available": false,
+  "checks": [
+    {
+      "new": "02_baselines/cohort1_random_cv.csv",
+      "reference": "cohort1_random_cv.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/cohort1_site_grouped_cv.csv",
+      "reference": "cohort1_site_grouped_cv.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/cohort2_random_cv.csv",
+      "reference": "cohort2_random_cv.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/common_coordinates_dev_site_cv.csv",
+      "reference": "common_coordinates_dev_site_cv.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/cohort2_metadata_controls.csv",
+      "reference": "cohort2_metadata_controls.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/cohort2_methylation_vs_combined_cv.csv",
+      "reference": "cohort2_methylation_vs_combined_cv.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "03_evaluation/fixed_model_eval_metrics.csv",
+      "reference": "fixed_model_eval_metrics.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "03_evaluation/fixed_model_eval_auc_interval.csv",
+      "reference": "fixed_model_eval_auc_interval.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "03_evaluation/fixed_model_eval_stage_sensitivity.csv",
+      "reference": "fixed_model_eval_stage_sensitivity.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "new": "02_baselines/cohort2_oof_stage_sensitivity.csv",
+      "reference": "cohort2_oof_stage_sensitivity.csv",
+      "status": "passed",
+      "absolute_tolerance": 1e-10
+    },
+    {
+      "file": "fixed_model_eval_predictions.csv",
+      "status": "passed",
+      "scope": "sample IDs, labels, scores and predictions"
+    },
+    {
+      "file": "cohort2_oof_predictions.csv",
+      "status": "passed",
+      "scope": "sample IDs, labels, scores and predictions"
+    }
+  ],
+  "packages": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "scope": "All three new notebooks executed in separate fresh kernels on original local inputs. Aggregate metrics and individual predictions matched source results. No new model selection performed.",
+  "environment_notes": [
+    "Restricted host produced psutil process-enumeration warnings during kernel teardown; all notebook cells completed without execution errors."
+  ],
+  "comparison_elapsed_seconds": 0.09,
+  "execution_timing": "Notebook execution completed before the comparison-only verification; total execution duration not recorded.",
+  "text_revision": {
+    "version": "0.1.1",
+    "scope": "Documentation, markdown cells, comments and module docstrings only.",
+    "checks": [
+      {
+        "file": "mesa_crc/__init__.py",
+        "check": "executable_module_ast",
+        "status": "passed"
+      },
+      {
+        "file": "mesa_crc/data.py",
+        "check": "executable_module_ast",
+        "status": "passed"
+      },
+      {
+        "file": "mesa_crc/evaluation.py",
+        "check": "executable_module_ast",
+        "status": "passed"
+      },
+      {
+        "file": "mesa_crc/models.py",
+        "check": "executable_module_ast",
+        "status": "passed"
+      },
+      {
+        "file": "notebooks/01_data_audit.ipynb",
+        "check": "all_code_cell_asts",
+        "status": "passed"
+      },
+      {
+        "file": "notebooks/02_baseline_models.ipynb",
+        "check": "all_code_cell_asts",
+        "status": "passed"
+      },
+      {
+        "file": "notebooks/03_fixed_evaluation.ipynb",
+        "check": "all_code_cell_asts",
+        "status": "passed"
+      }
+    ],
+    "recorded_outputs_and_requirements_byte_identical": true,
+    "numerical_execution": "Inherited v0.1 fresh-kernel execution; not repeated for text-only edits."
+  }
+}
